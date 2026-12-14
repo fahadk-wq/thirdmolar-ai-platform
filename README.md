@@ -48,7 +48,7 @@ Some setup tests use `git check-ignore`; initialize a fresh local Git repository
 
 ## Contribution and privacy
 
-Developed by Fahad Alobaid with AI coding assistance. The local commit history records Claude as a co-author. This public release is a reviewed source snapshot; the original local project and its history are preserved.
+Developed by Fahad Alobaid with AI coding assistance. This public release is a reviewed source snapshot; the original local project and its history are preserved.
 
 The source contains database field definitions, not patient records. Database passwords in the example configuration are placeholders. Do not add clinical notes, X-rays, audio, credentials, or model artifacts to this repository. Institutional approval and a separate deployment review are needed before real clinical use.
 
